@@ -13,7 +13,7 @@
   - CoreTelephony.framework
   - WebKit.framework
 - Disable ATS
-![image](uploads/8262a1a24ce80c8281ba3c4aae50dab6/image.png)
+![image](https://user-images.githubusercontent.com/48747866/134802992-a40edc7d-7c55-4418-af90-9eed3f4b4ae3.png)
 
 ### Request App Tracking Transparency (ATT) authorization
 To display the App Tracking Transparency authorization request for accessing the IDFA, update your Info.plist to add the 
