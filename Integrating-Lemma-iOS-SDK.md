@@ -15,8 +15,6 @@
 - Disable ATS
 ![image](https://user-images.githubusercontent.com/48747866/134802992-a40edc7d-7c55-4418-af90-9eed3f4b4ae3.png)
 
-
-
 ### Request App Tracking Transparency (ATT) authorization
 To display the App Tracking Transparency authorization request for accessing the IDFA, update your Info.plist to add the 
 
@@ -141,6 +139,9 @@ After ad is loaded call `playAd` in 'bannerViewDidReceiveAd' callback
 /// Indicates ad failed to load/render the add, gives error details
 - (void)bannerView:(LMInBannerVideo *)bannerView
 didFailToReceiveAdWithError:(NSError *_Nullable)error;
+
+// Indicatees Playback finished
+- (void)bannerViewDidFinishPlayingAd:(LMInBannerVideo *)bannerView; 
 
 /// Indicates ad interactions will results in modal presentation convering the screen
 - (void)bannerViewWillPresentModal:(LMInBannerVideo *)bannerView;
