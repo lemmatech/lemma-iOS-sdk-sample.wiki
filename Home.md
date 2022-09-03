@@ -15,7 +15,7 @@
 - Disable ATS
 ![image](https://user-images.githubusercontent.com/48747866/134802992-a40edc7d-7c55-4418-af90-9eed3f4b4ae3.png)
 
-### Request App Tracking Transparency (ATT) authorization
+### Request App Tracking Transparency (ATT) authorization / Give Access IDFA permission 
 To display the App Tracking Transparency authorization request for accessing the IDFA, update your Info.plist to add the 
 
 ```
